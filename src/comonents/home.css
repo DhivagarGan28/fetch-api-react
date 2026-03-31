@@ -1,0 +1,11 @@
+.main {
+     text-align: center;
+}
+
+.tabled {
+     width: 40%;
+     margin: auto;
+}
+.cursor{
+     cursor: pointer;
+}
